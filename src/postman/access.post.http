@@ -1,0 +1,22 @@
+@port = 5019
+@url_dev = http://localhost:{{port}}/v1/api
+
+### sign-up
+POST {{url_dev}}/signupeee
+Content-Type: application/json
+x-api-key: 263c4a2eb9e84657d81bf9f4572dd9c469ad4d2e2736c875d1585bf4ef30c6696f49ad48bbeb9ae840f014d7af4b46ab73a20c2d4bc18586f5c0812810e8a9a8
+
+{
+    "name": "Shop Name Updated 20",
+    "email": "shop20@123.com",
+    "password": "securePassword"
+}
+
+#  POST https://localhost:5355/webhook
+
+#  POST http://localhost:5005/webhook
+# Content-Type: application/json
+
+# {
+#     "event": "test"
+# }
